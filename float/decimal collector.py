@@ -1,1 +1,5 @@
-
+bread = input("What is the price of this bread?")
+bread = float(bread)
+banana = input("And how much is this banana?")
+banana = float(banana)
+print("The total sum of the bread and banana is:",banana+bread)
