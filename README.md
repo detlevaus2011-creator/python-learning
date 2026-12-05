@@ -10,7 +10,8 @@ Strings
 Integers 
 Arithmetic
 
-# Learn Python fundamentals
+## current goals
+Learn Python fundamentals
 Understand how programming works
 Build useful programs
 Eventually create larger projects later on
