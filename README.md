@@ -8,3 +8,4 @@ print, variables, arithmetic, strings, integers (no particular order)
 
 ## current goals
 Learn Python fundamentals, Understand how programming works, Build useful programs, Eventually create larger projects later on...
+ 🐍 🐍 🐍
